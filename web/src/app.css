@@ -142,12 +142,16 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ── Konami 8-bit mode ────────────────────────────────────── */
-body.konami-active {
-  font-family: monospace !important;
-  image-rendering: pixelated;
+/* filter goes on a child wrapper, NOT body — filter on body breaks position:fixed */
+body.konami-active > div,
+body.konami-active > main,
+body.konami-active > header,
+body.konami-active > footer {
   filter: contrast(1.2) saturate(0);
+  image-rendering: pixelated;
 }
 
+body.konami-active,
 body.konami-active * {
   font-family: monospace !important;
 }
