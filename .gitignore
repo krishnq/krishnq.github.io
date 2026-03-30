@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+web/build/
+web/.svelte-kit/
+infra/dist/
+infra/cdk.out/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CDK context — commit this file so hosted-zone lookups are reproducible
+# infra/cdk.context.json  ← intentionally NOT ignored
+
+# Logs
+*.log
+npm-debug.log*

@@ -1,0 +1,21 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "web",
+    "infra"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=web && npm run synth --workspace=infra",
+    "build:web": "npm run build --workspace=web",
+    "build:infra": "npm run build --workspace=infra",
+    "synth": "npm run synth --workspace=infra",
+    "deploy": "npm run deploy --workspace=infra",
+    "deploy:hotswap": "npm run deploy:hotswap --workspace=infra",
+    "diff": "npm run diff --workspace=infra",
+    "destroy": "npm run destroy --workspace=infra",
+    "dev": "npm run dev --workspace=web",
+    "lint": "npm run check --workspace=web"
+  }
+}
